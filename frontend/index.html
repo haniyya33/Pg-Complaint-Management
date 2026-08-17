@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PG Complaint Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>PG Complaint Management</h1>
+        <p>Report and track your complaints easily</p>
+    </header>
+
+    <main>
+
+        <section class="form-section">
+            <h2>Submit a Complaint</h2>
+
+            <form id="complaintForm">
+
+                <label for="name">Resident Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="room">Room / Flat Number</label>
+                <input type="text" id="room" placeholder="eg. A101">
+
+                <label for="contact">Contact Number</label>
+                <input type="tel" id="contact" placeholder="Enter your phone number">
+
+                <label for="category">Complaint Category</label>
+                <select id="category" required>
+                    <option value="">Select Category</option>
+                    <option>Water</option>
+                    <option>Electricity</option>
+                    <option>Maintenance</option>
+                    <option>Cleaning</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="priority">Priority</label>
+                <select id="priority" required>
+                    <option value="">Select Priority</option>
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+
+                <label for="description">Complaint Description</label>
+                <textarea id="description" placeholder="Describe your complaint" rows="4" required></textarea>
+
+                <button type="submit">Submit Complaint</button>
+
+            </form>
+
+            <p id="message"></p>
+        </section>
+
+
+        <section class="complaints-section">
+
+            <div class="section-heading">
+                <h2>Complaint List</h2>
+
+                <input
+                    type="text"
+                    id="search"
+                    placeholder="Search complaints..."
+                >
+            </div>
+
+            <div id="complaintList"></div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
